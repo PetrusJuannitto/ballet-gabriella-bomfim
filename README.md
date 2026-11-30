@@ -2,7 +2,7 @@
 
 Site da academia **Ballet Gabriella Bomfim**, de Brumado (BA): *"onde a magia ganha vida através da dança"*.
 
-🌐 **Site no ar:** https://petrusjuannitto.github.io/ballet-gabriella-bomfim/
+🌐 **Site no ar:** https://balletgabriellabomfim.com.br
 
 ## Tecnologias
 - HTML5 semântico
